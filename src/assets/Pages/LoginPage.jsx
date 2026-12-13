@@ -94,6 +94,9 @@ export default function Login({ onLogin }) {
             <button type="submit" className="submit-btn">
               Iniciar sesión
             </button>
+            <p className="demo-note">
+              Da click en iniciar sesión para ingresar y ver la app, no es necesario un correo real ni contraseña, ya que es solo una demostración.
+            </p>
           </form>
 
           <p className="signup">

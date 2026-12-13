@@ -14,6 +14,8 @@
 .header { padding: 0 64px; height: 24px; display: flex; align-items: center; }
 .logo { display: flex; align-items: center; gap: 12px; font-size: 24px; font-weight: 500; }
 
+
+
 .main { flex: 1; display: flex; justify-content: center; align-items: center; padding: 24px; }
 
 .card {
@@ -99,6 +101,14 @@
 .signup { margin: 30px 0 0; text-align: center; font-size: 14px; color: #6b7280; }
 
 .footer { text-align: center; font-size: 12px; color: #9ca3af; padding: 24px 0; }
+
+.demo-note {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 12.5px;
+  color: #dc2626;
+  opacity: 0.75;
+}
 
 @media (max-width: 520px) {
   .header { padding: 16px 20px; height: auto; }
